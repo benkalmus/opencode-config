@@ -179,83 +179,8 @@
         "baseURL": "http://cachyos:9900/v1"
       },
       "models": {
-        "qwen-3.6-35b-a3b": {
-          "name": "Qwen 3.6 35B A3B MoE",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          }
-        },
-        "qwen-3.6-35b-q4-mtp": {
-          "name": "qwen-3.6-35b-q4-mtp",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          }
-        },
-        "qwen-3.6-27b": {
-          "name": "Qwen 3.6 27B",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          }
-        },
-        "qwen-3.6-27b-fable": {
-          "name": "qwen-3.6-27b-fable",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          }
-        },
-        "qwen-3.8-27b-q4": {
-          "name": "Qwen 3.8 27B Q4",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          },
-          "settings": {
-            "chat_template_kwargs": {
-              "enable_thinking": true
-            }
-          },
-          "variants": [
-            {
-              "id": "low",
-              "settings": {
-                "chat_template_kwargs": {
-                  "enable_thinking": false
-                }
-              }
-            },
-            {
-              "id": "medium",
-              "settings": {
-                "chat_template_kwargs": {
-                  "enable_thinking": true
-                },
-                "reasoning_budget_tokens": 8000
-              }
-            },
-            {
-              "id": "high",
-              "settings": {
-                "chat_template_kwargs": {
-                  "enable_thinking": true
-                },
-                "reasoning_budget_tokens": 16000
-              }
-            }
-          ]
-        },
         "ornith-1.0": {
           "name": "ornith-1.0",
-          "limit": {
-            "context": 80000,
-            "output": 10000
-          }
-        },
-        "qwen-3.8-27b-vllm": {
-          "name": "Qwen 3.8 27B (vLLM)",
           "limit": {
             "context": 80000,
             "output": 10000
