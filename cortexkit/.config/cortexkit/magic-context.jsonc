@@ -10,6 +10,12 @@
     "llama-cpp/ornith-1.0": 65000,
     "llama-cpp/qwen-3.8-27b-q4": 65000,
     "llama-cpp/qwen-3.8-27b-vllm": 65000,
+    "llama-cpp/qwen4-unbound-llamacpp": 65000,
+    "llama-cpp/qwen4-unbound-strata": 65000,
+    "llama-cpp/inkling-mini-llamacpp": 65000,
+    "llama-cpp/inkling-mini-strata": 65000,
+    "llama-cpp/tess-4.5-llamacpp": 65000,
+    "llama-cpp/tess-4.5-strata": 65000,
   },
   "dreamer": {
     // Map new memories weekly; verify changed files nightly; re-check the full pool monthly.

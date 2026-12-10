@@ -176,7 +176,7 @@
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
         "apiKey": "noop",
-        "baseURL": "http://cachyos.local:9900/v1"
+        "baseURL": "http://cachyos:9900/v1"
       },
       "models": {
         "qwen-3.6-35b-a3b": {
@@ -259,6 +259,96 @@
           "limit": {
             "context": 80000,
             "output": 10000
+          }
+        },
+        "qwen4-unbound-llamacpp": {
+          "name": "Qwen4 35B-A3B Unbound v1.1 (llama.cpp)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 393216,
+            "input": 389120,
+            "output": 32768
+          }
+        },
+        "qwen4-unbound-strata": {
+          "name": "Qwen4 35B-A3B Unbound v1.1 (Strata)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 393216,
+            "input": 389120,
+            "output": 32768
+          }
+        },
+        "inkling-mini-llamacpp": {
+          "name": "Inkling 2 Mini (llama.cpp)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 393216,
+            "input": 389120,
+            "output": 32768
+          }
+        },
+        "inkling-mini-strata": {
+          "name": "Inkling 2 Mini (Strata)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 393216,
+            "input": 389120,
+            "output": 32768
+          }
+        },
+        "tess-4.5-llamacpp": {
+          "name": "Tess 4.5 26B A3B (llama.cpp)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 262144,
+            "input": 229376,
+            "output": 32768
+          }
+        },
+        "tess-4.5-strata": {
+          "name": "Tess 4.5 26B A3B (Strata)",
+          "capabilities": {
+            "tools": true,
+            "input": ["text", "image"],
+            "output": ["text"],
+            "reasoning": { "supported": true, "effort": ["low", "medium", "high"], "toggle": true }
+          },
+          "compatibility": { "reasoningField": "reasoning_content" },
+          "limit": {
+            "context": 262144,
+            "input": 229376,
+            "output": 32768
           }
         }
       }
