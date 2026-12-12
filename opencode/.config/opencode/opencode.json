@@ -216,8 +216,8 @@
             "output": 32768
           }
         },
-        "inkling-mini-llamacpp": {
-          "name": "Inkling 2 Mini (llama.cpp)",
+        "inkling2mini-llamacpp": {
+          "name": "Inkling2Mini (llama.cpp)",
           "capabilities": {
             "tools": true,
             "input": ["text", "image"],
@@ -231,8 +231,8 @@
             "output": 32768
           }
         },
-        "inkling-mini-strata": {
-          "name": "Inkling 2 Mini (Strata)",
+        "inkling2mini-strata": {
+          "name": "Inkling2Mini (Strata)",
           "capabilities": {
             "tools": true,
             "input": ["text"],
