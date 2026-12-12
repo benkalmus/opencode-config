@@ -226,8 +226,8 @@
           },
           "compatibility": { "reasoningField": "reasoning_content" },
           "limit": {
-            "context": 393216,
-            "input": 389120,
+            "context": 262144,
+            "input": 229376,
             "output": 32768
           }
         },
