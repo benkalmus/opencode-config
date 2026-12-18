@@ -18,11 +18,18 @@
     "llama-cpp/tess-4.5-strata": 65000,
   },
   "dreamer": {
+    "disable": true,
     // Map new memories weekly; verify changed files nightly; re-check the full pool monthly.
     "tasks": {
-      "map-memories": { "schedule": "0 2 * * 0" },
-      "verify": { "schedule": "0 3 * * *" },
-      "verify-broad": { "schedule": "0 4 1 * *" },
+      "map-memories": {
+        "schedule": "0 2 * * 0"
+      },
+      "verify": {
+        "schedule": "0 3 * * *"
+      },
+      "verify-broad": {
+        "schedule": "0 4 1 * *"
+      },
     },
     // The dreamer runs in a child session, so it needs an explicit model.
     "opencode": {
