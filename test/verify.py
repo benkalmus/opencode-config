@@ -146,8 +146,8 @@ def main() -> int:
 
     dreamer = magic.get("dreamer", {})
     check(
-        "dreamer is enabled",
-        dreamer.get("disable") is not True,
+        "dreamer is disabled",
+        dreamer.get("disable") is True,
         str(dreamer.get("disable")),
     )
     check(

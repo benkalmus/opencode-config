@@ -201,8 +201,8 @@
             "output": 32768
           }
         },
-        "qwen4-unbound-strata": {
-          "name": "Qwen4 35B-A3B Unbound v1.1 (Strata)",
+        "qwen4-35b-a3b-balanced": {
+          "name": "Qwen4 35B-A3B Unbound v1.1 Balanced (Strata)",
           "capabilities": {
             "tools": true,
             "input": ["text"],
